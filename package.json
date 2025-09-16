@@ -1,5 +1,5 @@
 {
-  "": "agent-wallboard-learn",
+  "name": "agent-wallboard-learn",
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
